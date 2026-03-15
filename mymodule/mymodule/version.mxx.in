@@ -23,16 +23,18 @@ export module mymodule:version;
 // 3.0.0-b.2    0000299999999995020
 // 2.2.0-a.1.z  0000200001999990011
 //
-MYMODULE_SYMEXPORT export static constexpr auto MYMODULE_VERSION       = $mymodule.version.project_number$ULL;
-MYMODULE_SYMEXPORT export static constexpr auto MYMODULE_VERSION_STR   = "$mymodule.version.project$";
-MYMODULE_SYMEXPORT export static constexpr auto MYMODULE_VERSION_ID    = "$mymodule.version.project_id$";
-MYMODULE_SYMEXPORT export static constexpr auto MYMODULE_VERSION_FULL  = "$mymodule.version$";
+export {
+MYMODULE_SYMEXPORT constexpr auto MYMODULE_VERSION       = $mymodule.version.project_number$ULL;
+MYMODULE_SYMEXPORT constexpr auto MYMODULE_VERSION_STR   = "$mymodule.version.project$";
+MYMODULE_SYMEXPORT constexpr auto MYMODULE_VERSION_ID    = "$mymodule.version.project_id$";
+MYMODULE_SYMEXPORT constexpr auto MYMODULE_VERSION_FULL  = "$mymodule.version$";
 
-MYMODULE_SYMEXPORT export static constexpr auto MYMODULE_VERSION_MAJOR = $mymodule.version.major$;
-MYMODULE_SYMEXPORT export static constexpr auto MYMODULE_VERSION_MINOR = $mymodule.version.minor$;
-MYMODULE_SYMEXPORT export static constexpr auto MYMODULE_VERSION_PATCH = $mymodule.version.patch$;
+MYMODULE_SYMEXPORT constexpr auto MYMODULE_VERSION_MAJOR = $mymodule.version.major$;
+MYMODULE_SYMEXPORT constexpr auto MYMODULE_VERSION_MINOR = $mymodule.version.minor$;
+MYMODULE_SYMEXPORT constexpr auto MYMODULE_VERSION_PATCH = $mymodule.version.patch$;
 
-MYMODULE_SYMEXPORT export static constexpr auto MYMODULE_PRE_RELEASE   = $mymodule.version.pre_release$;
+MYMODULE_SYMEXPORT constexpr auto MYMODULE_PRE_RELEASE   = $mymodule.version.pre_release$;
 
-MYMODULE_SYMEXPORT export static constexpr auto MYMODULE_SNAPSHOT_SN   = $mymodule.version.snapshot_sn$ULL;
-MYMODULE_SYMEXPORT export static constexpr auto MYMODULE_SNAPSHOT_ID   = "$mymodule.version.snapshot_id$";
+MYMODULE_SYMEXPORT constexpr auto MYMODULE_SNAPSHOT_SN   = $mymodule.version.snapshot_sn$ULL;
+MYMODULE_SYMEXPORT constexpr auto MYMODULE_SNAPSHOT_ID   = "$mymodule.version.snapshot_id$";
+}
