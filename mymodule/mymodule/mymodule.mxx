@@ -1,0 +1,24 @@
+module;
+
+#include <mymodule/export.hxx>
+
+export module mymodule;
+
+export import :version;
+
+export import std;
+
+namespace mymodule
+{
+  // Print a greeting for the specified name into the specified
+  // stream. Throw std::invalid_argument if the name is empty.
+  //
+  MYMODULE_SYMEXPORT void
+  say_hello (std::ostream& out, const std::string& name)
+  {
+    if (name.empty ())
+      throw std::invalid_argument ("empty name");
+
+    out << "Hello, " << name << '!' << std::endl;
+  }
+}
